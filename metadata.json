@@ -1,0 +1,6 @@
+{
+  "name": "Taklifnoma",
+  "description": "Har xil turdagi nafis taklifnomalar yaratish, bezash, muhr bosish va konvertga joylash uchun interaktiv o'yin va ijodiy ustaxona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
